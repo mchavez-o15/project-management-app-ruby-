@@ -1,0 +1,23 @@
+# == Schema Information
+#
+# Table name: payments
+#
+#  id         :integer          not null, primary key
+#  email      :string
+#  token      :string
+#  tenant_id  :integer
+#  created_at :datetime         not null
+#  updated_at :datetime         not null
+#
+
+# Read about fixtures at http://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  email: MyString
+  token: MyString
+  tenant_id: one
+
+two:
+  email: MyString
+  token: MyString
+  tenant_id: two
